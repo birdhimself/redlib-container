@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # supported versions here: https://hub.docker.com/_/rust
-FROM rust:1.100.1-alpine@sha256:b8769b1979dc43609b76fbdedeef1cf9eab05958d18dea18cf8a73e6f50a4ba8 AS builder
+FROM rust:1.100.1-alpine@sha256:68c96a48cf7f805dc474b7f73379b03b79753d9894bf35d2fbdfa5c59b06e8b0 AS builder
 
 # renovate: packageName=https://github.com/redlib-org/redlib branch=main
 ARG REDLIB_REF=ba116c1186f6b0f9d45f0ae50c827e13eb2f5ea2
